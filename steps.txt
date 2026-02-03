@@ -1,0 +1,18 @@
+1- npm init -y
+2- npm i express nodemon mongoose pcrypt 
+3- app.js --> create server 
+4- folder --> database : 
+                1- dbconnection.js 
+                2- folder --> models: 
+                        1- usermodel
+                        2- notemodel
+
+                npm i jsonwebtoken
+
+__________________________________________________
+
+1- events 
+2- web socket--> chat, Notifcations
+3- stream 
+4- multer --> uploading files 
+5- schedaule
